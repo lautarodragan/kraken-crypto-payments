@@ -21,7 +21,7 @@
   "homepage": "https://github.com/lautarodragan/kraken-crypto-payments-challenge#readme",
   "dependencies": {
     "decimal.js": "10.2.0",
-    "mongodb": "3.5.3"
+    "mongodb": "7.9.0"
   },
   "devDependencies": {
     "@types/mongodb": "3.3.16",
